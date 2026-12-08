@@ -181,6 +181,9 @@ export default function CoachingPage() {
           {/* Cohort 월간 운영 일정 */}
           <div>
             <SectionLabel color="#635BFF" text="Cohort 월간 운영 일정" />
+            <p className="text-sm text-gray-600 leading-relaxed mb-4">
+              이 일정에서 <strong className="text-gray-900">Ent+ 세션</strong>을 신청해주세요.
+            </p>
             <div className="rounded-2xl border border-gray-200 bg-white overflow-hidden shadow-sm mb-3">
               <table className="w-full text-sm">
                 <thead>
@@ -219,7 +222,7 @@ export default function CoachingPage() {
               </table>
             </div>
             <p className="text-xs text-gray-400">
-              세션은 2주 주기로 반복되며, 정확한 날짜와 신청은 Trailhead Academy 카탈로그에서 확인하세요.
+              2주 주기로 반복되며, 정확한 날짜와 신청은 Trailhead Academy 카탈로그에서 확인하세요.
             </p>
           </div>
 

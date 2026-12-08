@@ -52,7 +52,7 @@ const navItems = [
     href: '/user-session',
   },
   {
-    label: 'Cohort & Expert Coaching',
+    label: 'Slack 지원',
     href: '/coaching',
   },
 ];
