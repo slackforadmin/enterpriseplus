@@ -51,6 +51,10 @@ const navItems = [
     label: '사용자 세션',
     href: '/user-session',
   },
+  {
+    label: 'Cohort & Expert Coaching',
+    href: '/coaching',
+  },
 ];
 
 const referenceItems = [

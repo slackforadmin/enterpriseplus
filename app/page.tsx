@@ -98,6 +98,33 @@ export default function Home() {
       {/* Journey timeline */}
       <div className="px-6 md:px-12 py-14">
         <div className="max-w-3xl">
+          {/* 론치 지원 안내 배너 */}
+          <Link
+            href="/coaching"
+            className="group flex items-center gap-4 mb-10 rounded-xl border border-[#635BFF]/20 bg-[#635BFF]/[0.05] px-5 py-4 hover:bg-[#635BFF]/[0.09] hover:border-[#635BFF]/30 transition-colors"
+          >
+            <span className="w-10 h-10 rounded-xl bg-[#635BFF]/10 flex items-center justify-center flex-shrink-0">
+              <svg className="w-5 h-5 text-[#635BFF]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+                <path strokeLinecap="round" strokeLinejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+              </svg>
+            </span>
+            <div className="flex-1 min-w-0">
+              <p className="text-sm font-semibold text-[var(--foreground)]">
+                혼자 하기 부담되시나요? 전문가와 함께 하세요
+              </p>
+              <p className="text-sm text-[var(--muted)] mt-0.5">
+                Cohort 그룹 세션과 1:1 Expert Coaching으로 더 빠르고 안정적으로 시작할 수 있습니다.
+              </p>
+            </div>
+            <span className="flex-shrink-0 inline-flex items-center gap-1 text-sm font-medium text-[#635BFF]">
+              자세히 보기
+              <svg className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </span>
+          </Link>
+
           <h2 className="text-xs font-semibold text-[var(--muted)] uppercase tracking-wider mb-8">
             론치 여정
           </h2>
