@@ -180,7 +180,7 @@ export default function CoachingPage() {
         <div className="grid lg:grid-cols-2 gap-x-8 gap-y-10 mb-14">
           {/* Cohort 월간 운영 일정 */}
           <div>
-            <SectionLabel color="#635BFF" text="Cohort 월간 운영 일정" />
+            <SectionLabel color="#635BFF" text="Cohort 월간 운영 일정" plain />
             <p className="text-sm text-gray-600 leading-relaxed mb-4">
               이 일정에서 <strong className="text-gray-900">Ent+ 세션</strong>을 신청해주세요.
             </p>
@@ -265,7 +265,7 @@ export default function CoachingPage() {
         </div>
 
         {/* Expert Coaching 세션 카탈로그 */}
-        <SectionLabel color="#007a5a" text="Expert Coaching 세션 카탈로그" />
+        <SectionLabel color="#007a5a" text="Expert Coaching 세션 카탈로그" plain />
         <p className="text-sm text-gray-600 leading-relaxed mb-5">
           Expert Coaching에서 신청할 수 있는 Slack 전문가 코칭 세션입니다. 필요한 주제를 선택해{' '}
           <a href={EXPERT_COACHING_URL} target="_blank" rel="noopener noreferrer" className="text-[#007a5a] font-medium hover:underline">
