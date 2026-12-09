@@ -271,7 +271,10 @@ export default function CoachingPage() {
           <a href={EXPERT_COACHING_URL} target="_blank" rel="noopener noreferrer" className="text-[#007a5a] font-medium hover:underline">
             Expert Coaching 카탈로그
           </a>
-          에서 신청하세요.
+          에서 신청하세요.<br />
+          모든 세션은{' '}
+          <span className="font-semibold text-gray-900">🖥 비대면(온라인)</span>으로 진행되며{' '}
+          <span className="font-semibold text-gray-900">⏱ 세션당 약 1시간</span> 소요됩니다.
         </p>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-5">
           {coachingSessions.map((s) => (
