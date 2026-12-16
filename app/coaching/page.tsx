@@ -183,7 +183,7 @@ export default function CoachingPage() {
             <SectionLabel color="#635BFF" text="Cohort 월간 운영 일정" plain />
             <p className="text-sm text-gray-600 leading-relaxed mb-4">
               이 일정에서 <strong className="text-gray-900">Ent+ 세션</strong>을 신청해주세요.<br />
-              신청은 <strong className="text-gray-900">세션 시작일 전전날(2일 전) 18:00</strong>까지 접수 가능합니다.
+              신청은 <strong className="text-gray-900">세션 시작일 2일 전 18:00</strong>까지 가능합니다.
             </p>
             <div className="rounded-2xl border border-gray-200 bg-white overflow-hidden shadow-sm mb-3">
               <table className="w-full text-sm">
