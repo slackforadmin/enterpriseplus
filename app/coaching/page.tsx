@@ -181,7 +181,7 @@ export default function CoachingPage() {
           {/* Cohort 월간 운영 일정 */}
           <div>
             <SectionLabel color="#635BFF" text="Cohort 월간 운영 일정" plain />
-            <p className="text-sm text-gray-600 leading-relaxed mb-4">
+            <p className="text-sm text-gray-600 leading-relaxed mb-4 min-h-[46px]">
               이 일정에서 <strong className="text-gray-900">Ent+ 세션</strong>을 신청해주세요.<br />
               신청은 <strong className="text-gray-900">세션 시작일 2일 전 18:00</strong>까지 가능합니다.
             </p>
@@ -230,7 +230,7 @@ export default function CoachingPage() {
           {/* Ent+ 마이그레이션 사전 준비 */}
           <div>
             <SectionLabel color="#635BFF" text="Ent+ 마이그레이션 사전 준비" plain />
-            <p className="text-sm text-gray-600 leading-relaxed mb-4">
+            <p className="text-sm text-gray-600 leading-relaxed mb-4 min-h-[46px]">
               세션 당일 함께 진행할 수 있도록, 아래 항목을 <strong className="text-gray-900">미리 준비</strong>한 상태로 참석해 주세요.
             </p>
             <div className="space-y-2.5">
